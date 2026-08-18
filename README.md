@@ -1,6 +1,6 @@
 # Greeter
 
-A smal example project used to practce a first pull request workflow.
+A small example project used to practice a first pull request workflow.
 
 ## What it does
 
